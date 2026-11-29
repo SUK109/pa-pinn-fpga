@@ -1,0 +1,271 @@
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+done

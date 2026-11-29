@@ -1,0 +1,46 @@
+{
+ "mixed16_lut1024": {
+  "weight": "ap_fixed<16,4>",
+  "bias": "ap_fixed<16,4>",
+  "accum": "ap_fixed<24,8>",
+  "act": "ap_fixed<16,2>",
+  "out": "ap_fixed<20,1>",
+  "out_accum": "ap_fixed<28,6>",
+  "inp": "ap_fixed<16,2>",
+  "table": "ap_fixed<18,2>",
+  "table_size": 1024
+ },
+ "mixed16_lut4096": {
+  "weight": "ap_fixed<16,4>",
+  "bias": "ap_fixed<16,4>",
+  "accum": "ap_fixed<24,8>",
+  "act": "ap_fixed<16,2>",
+  "out": "ap_fixed<20,1>",
+  "out_accum": "ap_fixed<28,6>",
+  "inp": "ap_fixed<16,2>",
+  "table": "ap_fixed<18,2>",
+  "table_size": 4096
+ },
+ "mixed16_lut8192": {
+  "weight": "ap_fixed<16,4>",
+  "bias": "ap_fixed<16,4>",
+  "accum": "ap_fixed<24,8>",
+  "act": "ap_fixed<16,2>",
+  "out": "ap_fixed<20,1>",
+  "out_accum": "ap_fixed<28,6>",
+  "inp": "ap_fixed<16,2>",
+  "table": "ap_fixed<18,2>",
+  "table_size": 8192
+ },
+ "mixed12_lut8192": {
+  "weight": "ap_fixed<12,2>",
+  "bias": "ap_fixed<12,2>",
+  "accum": "ap_fixed<24,8>",
+  "act": "ap_fixed<16,2>",
+  "out": "ap_fixed<20,1>",
+  "out_accum": "ap_fixed<28,6>",
+  "inp": "ap_fixed<16,2>",
+  "table": "ap_fixed<18,2>",
+  "table_size": 8192
+ }
+}

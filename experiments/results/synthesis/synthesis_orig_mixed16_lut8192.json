@@ -1,0 +1,31 @@
+{
+ "part": "xcu200-fsgd2104-2-e",
+ "clock_ns": 5.0,
+ "tool": "vitis-run",
+ "results": {
+  "orig_mixed16_lut8192": {
+   "report": {
+    "CSynthesisReport": {
+     "TargetClockPeriod": "5.00",
+     "EstimatedClockPeriod": "3.516",
+     "BestLatency": "13",
+     "WorstLatency": "13",
+     "IntervalMin": "1",
+     "IntervalMax": "1",
+     "BRAM_18K": "320",
+     "DSP": "1488",
+     "FF": "12430",
+     "LUT": "53328",
+     "URAM": "0",
+     "AvailableBRAM_18K": "4320",
+     "AvailableDSP": "6840",
+     "AvailableFF": "2364480",
+     "AvailableLUT": "1182240",
+     "AvailableURAM": "960"
+    }
+   },
+   "wall_seconds": 239.26611638069153,
+   "model": "runs/lam0.005_seed0.pt"
+  }
+ }
+}

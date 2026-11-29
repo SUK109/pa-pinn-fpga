@@ -1,0 +1,980 @@
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+Interpreting Model ...
+Topology:
+Layer name: _0, layer type: Dense, input shape: [[None, 4]]
+Layer name: _1, layer type: Activation, input shape: [[None, 32]]
+Layer name: _2, layer type: Dense, input shape: [[None, 32]]
+Layer name: _3, layer type: Activation, input shape: [[None, 32]]
+Layer name: _4, layer type: Dense, input shape: [[None, 32]]
+Layer name: _5, layer type: Activation, input shape: [[None, 16]]
+Layer name: _6, layer type: Dense, input shape: [[None, 16]]
+{
+ "ablation": {
+  "0.0": {
+   "price_mae": [
+    1.2950888068683355,
+    0.049150671259769387
+   ],
+   "med_rel_err_pct": [
+    3.1436742236419186,
+    0.5550079835573192
+   ],
+   "delta_mae": [
+    0.0822824190323109,
+    0.003585489328868396
+   ],
+   "gamma_mae": [
+    0.007255503259349679,
+    0.00016220847098773262
+   ],
+   "final_pde_mse": [
+    0.01180851012468338,
+    0.0035919108045927664
+   ],
+   "gamma_negative_frac": [
+    0.02222222222222222,
+    0.01859244503409057
+   ],
+   "convex_viol_1DTE": [
+    0.02277904328018223,
+    0.01911268971608477
+   ],
+   "convex_viol_30DTE": [
+    0.006378132118451024,
+    0.00600952435456625
+   ],
+   "lower_bound_viol_1DTE": [
+    0.6417233560090703,
+    0.01897188268784751
+   ],
+   "n_seeds": 5
+  },
+  "0.005": {
+   "price_mae": [
+    1.3471292248641495,
+    0.06789326222490986
+   ],
+   "med_rel_err_pct": [
+    3.5188576151527458,
+    0.5755579450341457
+   ],
+   "delta_mae": [
+    0.08595496098772566,
+    0.004454700365541006
+   ],
+   "gamma_mae": [
+    0.007398417445620231,
+    0.00019797792000755547
+   ],
+   "final_pde_mse": [
+    0.006065038125962019,
+    0.0013578890554985484
+   ],
+   "gamma_negative_frac": [
+    0.0044444444444444444,
+    0.005443310539518174
+   ],
+   "convex_viol_1DTE": [
+    0.006378132118451026,
+    0.007811584601130865
+   ],
+   "convex_viol_30DTE": [
+    0.0,
+    0.0
+   ],
+   "lower_bound_viol_1DTE": [
+    0.6331065759637188,
+    0.022511879629915403
+   ],
+   "n_seeds": 5
+  },
+  "0.05": {
+   "price_mae": [
+    1.497549213829624,
+    0.11730304018314126
+   ],
+   "med_rel_err_pct": [
+    5.162608414676798,
+    1.0496134504245305
+   ],
+   "delta_mae": [
+    0.09628239847667466,
+    0.007084784015643431
+   ],
+   "gamma_mae": [
+    0.007870849766081827,
+    0.00023698018468328984
+   ],
+   "final_pde_mse": [
+    0.0011930916225537658,
+    0.00023129290306439976
+   ],
+   "gamma_negative_frac": [
+    0.0,
+    0.0
+   ],
+   "convex_viol_1DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_viol_30DTE": [
+    0.0,
+    0.0
+   ],
+   "lower_bound_viol_1DTE": [
+    0.6099773242630385,
+    0.015379433068311278
+   ],
+   "n_seeds": 5
+  },
+  "0.5": {
+   "price_mae": [
+    1.6075722715405856,
+    0.1570797035617673
+   ],
+   "med_rel_err_pct": [
+    6.263967096682367,
+    1.0670691333488902
+   ],
+   "delta_mae": [
+    0.10155623780551808,
+    0.009119346039390857
+   ],
+   "gamma_mae": [
+    0.008066274120116613,
+    0.0001732253946303377
+   ],
+   "final_pde_mse": [
+    0.000181311895721592,
+    4.5492331633850526e-05
+   ],
+   "gamma_negative_frac": [
+    0.0,
+    0.0
+   ],
+   "convex_viol_1DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_viol_30DTE": [
+    0.0,
+    0.0
+   ],
+   "lower_bound_viol_1DTE": [
+    0.6145124716553287,
+    0.028790150109939006
+   ],
+   "n_seeds": 5
+  }
+ },
+ "fixed": {
+  "weightonly_16_6": {
+   "price_mae": [
+    1.4295957710537361,
+    0.09222782537078833
+   ],
+   "price_mae_pct_spot": [
+    0.240268196815754,
+    0.015500474852233343
+   ],
+   "med_rel_err_pct": [
+    4.079653207689317,
+    1.081518204481012
+   ],
+   "price_max_ae": [
+    5.568037638855287,
+    0.6096392727853027
+   ],
+   "negative_price_1DTE": [
+    0.3183673469387755,
+    0.024657192234137305
+   ],
+   "lower_bound_1c_1DTE": [
+    0.61859410430839,
+    0.03452078409793209
+   ],
+   "monotone_1c_1DTE": [
+    0.006363636363636363,
+    0.012727272727272726
+   ],
+   "convex_1c_1DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_1DTE": [
+    0.005466970387243736,
+    0.0068488821769352665
+   ],
+   "negative_price_30DTE": [
+    0.0,
+    0.0
+   ],
+   "lower_bound_1c_30DTE": [
+    0.023582766439909298,
+    0.0471655328798186
+   ],
+   "monotone_1c_30DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_1c_30DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_30DTE": [
+    0.0,
+    0.0
+   ],
+   "n_seeds": 5
+  },
+  "weightonly_12_4": {
+   "price_mae": [
+    1.6341487364948606,
+    0.1859050516859754
+   ],
+   "price_mae_pct_spot": [
+    0.2746468464697244,
+    0.031244546501844613
+   ],
+   "med_rel_err_pct": [
+    5.885658505473661,
+    2.0567670896526304
+   ],
+   "price_max_ae": [
+    5.287593752477415,
+    0.8284888270127508
+   ],
+   "negative_price_1DTE": [
+    0.3369614512471655,
+    0.03655227515575488
+   ],
+   "lower_bound_1c_1DTE": [
+    0.653968253968254,
+    0.07665069943403141
+   ],
+   "monotone_1c_1DTE": [
+    0.0036363636363636364,
+    0.007272727272727273
+   ],
+   "convex_1c_1DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_1DTE": [
+    0.00683371298405467,
+    0.008400496088649557
+   ],
+   "negative_price_30DTE": [
+    0.0163265306122449,
+    0.0223744152082431
+   ],
+   "lower_bound_1c_30DTE": [
+    0.10340136054421767,
+    0.09595454521091404
+   ],
+   "monotone_1c_30DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_1c_30DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_30DTE": [
+    0.0,
+    0.0
+   ],
+   "n_seeds": 5
+  },
+  "uniform_16_6": {
+   "price_mae": [
+    8.357963458171593,
+    6.960211451194587
+   ],
+   "price_mae_pct_spot": [
+    1.4046997408691755,
+    1.1697834371755609
+   ],
+   "med_rel_err_pct": [
+    46.560937255255126,
+    41.612012986284086
+   ],
+   "price_max_ae": [
+    14.588083792627652,
+    7.582641432547923
+   ],
+   "negative_price_1DTE": [
+    0.44036281179138326,
+    0.15791432713157072
+   ],
+   "lower_bound_1c_1DTE": [
+    0.7287981859410431,
+    0.24751104436550442
+   ],
+   "monotone_1c_1DTE": [
+    0.39136363636363636,
+    0.024069458717952227
+   ],
+   "convex_1c_1DTE": [
+    0.4277904328018224,
+    0.014507228544957318
+   ],
+   "convex_1DTE": [
+    0.46332574031890655,
+    0.013863438774216813
+   ],
+   "negative_price_30DTE": [
+    0.27346938775510204,
+    0.23120624419187888
+   ],
+   "lower_bound_1c_30DTE": [
+    0.5138321995464852,
+    0.4198689323492709
+   ],
+   "monotone_1c_30DTE": [
+    0.3809090909090909,
+    0.01798759903400852
+   ],
+   "convex_1c_30DTE": [
+    0.4145785876993166,
+    0.0057626927747943335
+   ],
+   "convex_30DTE": [
+    0.4533029612756264,
+    0.012139328104304544
+   ],
+   "n_seeds": 5
+  },
+  "uniform_12_4": {
+   "price_mae": [
+    26.09239653299496,
+    25.80075361603938
+   ],
+   "price_mae_pct_spot": [
+    4.385276728234446,
+    4.3362611119393915
+   ],
+   "med_rel_err_pct": [
+    153.9981260605262,
+    156.2092104877481
+   ],
+   "price_max_ae": [
+    38.02686607568309,
+    27.632174178678195
+   ],
+   "negative_price_1DTE": [
+    0.5614512471655329,
+    0.3299350117914133
+   ],
+   "lower_bound_1c_1DTE": [
+    0.7528344671201814,
+    0.27667372800287826
+   ],
+   "monotone_1c_1DTE": [
+    0.27045454545454545,
+    0.06914471589020517
+   ],
+   "convex_1c_1DTE": [
+    0.3339407744874715,
+    0.03533616296977734
+   ],
+   "convex_1DTE": [
+    0.3544419134396355,
+    0.03242635015813073
+   ],
+   "negative_price_30DTE": [
+    0.4770975056689343,
+    0.37686665518377815
+   ],
+   "lower_bound_1c_30DTE": [
+    0.6213151927437641,
+    0.3620911209836666
+   ],
+   "monotone_1c_30DTE": [
+    0.31818181818181823,
+    0.08547388562576844
+   ],
+   "convex_1c_30DTE": [
+    0.33895216400911166,
+    0.025504391803696402
+   ],
+   "convex_30DTE": [
+    0.36127562642369015,
+    0.028106053421753402
+   ],
+   "n_seeds": 5
+  },
+  "mixed16_lut1024": {
+   "price_mae": [
+    3.0410860345610606,
+    0.6749102332246497
+   ],
+   "price_mae_pct_spot": [
+    0.5111068965648842,
+    0.11343029129826043
+   ],
+   "med_rel_err_pct": [
+    15.524517722069362,
+    4.445744916902824
+   ],
+   "price_max_ae": [
+    8.043652950181785,
+    1.189216422879829
+   ],
+   "negative_price_1DTE": [
+    0.30884353741496595,
+    0.09395967356792853
+   ],
+   "lower_bound_1c_1DTE": [
+    0.5659863945578232,
+    0.24164123291747835
+   ],
+   "monotone_1c_1DTE": [
+    0.41409090909090907,
+    0.006165754530113874
+   ],
+   "convex_1c_1DTE": [
+    0.48656036446469253,
+    0.01750284529594403
+   ],
+   "convex_1DTE": [
+    0.49020501138952166,
+    0.016763890198609677
+   ],
+   "negative_price_30DTE": [
+    0.10476190476190475,
+    0.09066212233146592
+   ],
+   "lower_bound_1c_30DTE": [
+    0.25986394557823134,
+    0.22619249369692257
+   ],
+   "monotone_1c_30DTE": [
+    0.4454545454545455,
+    0.019069251784911853
+   ],
+   "convex_1c_30DTE": [
+    0.483371298405467,
+    0.004646031447464947
+   ],
+   "convex_30DTE": [
+    0.4861047835990888,
+    0.004224883141455897
+   ],
+   "n_seeds": 5
+  },
+  "mixed16_lut4096": {
+   "price_mae": [
+    1.7320721271952397,
+    0.3334442689941316
+   ],
+   "price_mae_pct_spot": [
+    0.2911045591924773,
+    0.05604105361245908
+   ],
+   "med_rel_err_pct": [
+    6.841948438548087,
+    1.8017523671299749
+   ],
+   "price_max_ae": [
+    6.030581748361771,
+    0.46854730880877815
+   ],
+   "negative_price_1DTE": [
+    0.3310657596371882,
+    0.04173814191326453
+   ],
+   "lower_bound_1c_1DTE": [
+    0.637641723356009,
+    0.09454885028961794
+   ],
+   "monotone_1c_1DTE": [
+    0.31227272727272726,
+    0.01882937743382544
+   ],
+   "convex_1c_1DTE": [
+    0.48428246013667425,
+    0.00714550667032262
+   ],
+   "convex_1DTE": [
+    0.4924829157175399,
+    0.006664573502655043
+   ],
+   "negative_price_30DTE": [
+    0.010430839002267574,
+    0.020861678004535148
+   ],
+   "lower_bound_1c_30DTE": [
+    0.10249433106575964,
+    0.12071843391639075
+   ],
+   "monotone_1c_30DTE": [
+    0.32363636363636367,
+    0.020154362979450332
+   ],
+   "convex_1c_30DTE": [
+    0.49384965831435074,
+    0.012837360185517451
+   ],
+   "convex_30DTE": [
+    0.49931662870159454,
+    0.009269699293565298
+   ],
+   "n_seeds": 5
+  },
+  "mixed16_lut8192": {
+   "price_mae": [
+    1.5661711823499056,
+    0.2655591773042683
+   ],
+   "price_mae_pct_spot": [
+    0.26322204745376565,
+    0.04463179450491904
+   ],
+   "med_rel_err_pct": [
+    4.907327370271624,
+    1.823803987731744
+   ],
+   "price_max_ae": [
+    5.701176917429154,
+    0.5362108164664365
+   ],
+   "negative_price_1DTE": [
+    0.33378684807256237,
+    0.035605961771229974
+   ],
+   "lower_bound_1c_1DTE": [
+    0.6448979591836734,
+    0.07554254242738913
+   ],
+   "monotone_1c_1DTE": [
+    0.22590909090909092,
+    0.018102097956127165
+   ],
+   "convex_1c_1DTE": [
+    0.4829157175398633,
+    0.01038884214213339
+   ],
+   "convex_1DTE": [
+    0.4952164009111618,
+    0.006378132118451037
+   ],
+   "negative_price_30DTE": [
+    0.0022675736961451248,
+    0.0045351473922902496
+   ],
+   "lower_bound_1c_30DTE": [
+    0.08344671201814059,
+    0.10320225888349395
+   ],
+   "monotone_1c_30DTE": [
+    0.2259090909090909,
+    0.025857204824232524
+   ],
+   "convex_1c_30DTE": [
+    0.4810933940774487,
+    0.004417020371222163
+   ],
+   "convex_30DTE": [
+    0.4952164009111617,
+    0.004906756088505251
+   ],
+   "n_seeds": 5
+  },
+  "mixed12_lut8192": {
+   "price_mae": [
+    1.9114857379827306,
+    0.5074569353968597
+   ],
+   "price_mae_pct_spot": [
+    0.3212581072239883,
+    0.08528687989863187
+   ],
+   "med_rel_err_pct": [
+    6.915938696679866,
+    3.1974232481892724
+   ],
+   "price_max_ae": [
+    6.127897536630814,
+    0.3757429000043293
+   ],
+   "negative_price_1DTE": [
+    0.35102040816326535,
+    0.04383871555045651
+   ],
+   "lower_bound_1c_1DTE": [
+    0.6326530612244898,
+    0.1563672521687797
+   ],
+   "monotone_1c_1DTE": [
+    0.225,
+    0.020978146834935138
+   ],
+   "convex_1c_1DTE": [
+    0.48063781321184507,
+    0.0074859575057653815
+   ],
+   "convex_1DTE": [
+    0.49886104783599095,
+    0.011066020775846137
+   ],
+   "negative_price_30DTE": [
+    0.05714285714285714,
+    0.05632353631296154
+   ],
+   "lower_bound_1c_30DTE": [
+    0.163265306122449,
+    0.16455149711135358
+   ],
+   "monotone_1c_30DTE": [
+    0.21863636363636366,
+    0.024704869530365808
+   ],
+   "convex_1c_30DTE": [
+    0.4861047835990888,
+    0.010248038158726195
+   ],
+   "convex_30DTE": [
+    0.49931662870159454,
+    0.01042872268087436
+   ],
+   "n_seeds": 5
+  },
+  "fp32": {
+   "price_mae": [
+    1.3471292248641495,
+    0.06789326222490986
+   ],
+   "price_mae_pct_spot": [
+    0.22640827308641165,
+    0.011410632306707542
+   ],
+   "med_rel_err_pct": [
+    3.5188576151527458,
+    0.5755579450341457
+   ],
+   "price_max_ae": [
+    5.374967459631273,
+    0.45740433205960984
+   ],
+   "delta_mae": [
+    0.08595496098772566,
+    0.004454700365541006
+   ],
+   "gamma_mae": [
+    0.007398417445620231,
+    0.00019797792000755547
+   ],
+   "negative_price_1DTE": [
+    0.326984126984127,
+    0.017293130126927552
+   ],
+   "lower_bound_1c_1DTE": [
+    0.6331065759637188,
+    0.022511879629915403
+   ],
+   "monotone_1c_1DTE": [
+    0.005454545454545454,
+    0.010909090909090908
+   ],
+   "convex_1c_1DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_1DTE": [
+    0.006378132118451026,
+    0.007811584601130865
+   ],
+   "negative_price_30DTE": [
+    0.0,
+    0.0
+   ],
+   "lower_bound_1c_30DTE": [
+    0.0,
+    0.0
+   ],
+   "monotone_1c_30DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_1c_30DTE": [
+    0.0,
+    0.0
+   ],
+   "convex_30DTE": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "weight_abs_max": {
+  "0.weight": 0.9102767705917358,
+  "0.bias": 0.47923794388771057,
+  "2.weight": 0.28596413135528564,
+  "2.bias": 0.20009467005729675,
+  "4.weight": 0.41310903429985046,
+  "4.bias": 0.17331917583942413,
+  "6.weight": 0.22829703986644745,
+  "6.bias": 0.08923743665218353
+ }
+}

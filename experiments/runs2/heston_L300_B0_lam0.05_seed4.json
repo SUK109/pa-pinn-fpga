@@ -1,0 +1,16 @@
+{
+ "model": "heston",
+ "seed": 4,
+ "lam_pde": 0.05,
+ "lam_data": 100.0,
+ "labels": 300,
+ "boundary": 0,
+ "epochs": 3500,
+ "n": 10000,
+ "out": "runs2",
+ "train_seconds": 237.9309151172638,
+ "final_loss": 7.684040610911325e-06,
+ "final_data_mse": 2.6809676256789317e-08,
+ "final_pde_mse": 0.00010006146476371214,
+ "n_labelled": 300
+}

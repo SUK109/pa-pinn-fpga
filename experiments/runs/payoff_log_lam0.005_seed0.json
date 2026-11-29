@@ -1,0 +1,11 @@
+{
+ "arch": "payoff",
+ "tau_sampling": "log",
+ "seed": 0,
+ "lam_pde": 0.005,
+ "train_seconds": 168.26883482933044,
+ "final_loss": 2.018988197960425e-06,
+ "final_data_mse": 1.4087826905040401e-08,
+ "final_pde_mse": 0.0001220410704263486,
+ "price_mae": 0.021593237790916778
+}

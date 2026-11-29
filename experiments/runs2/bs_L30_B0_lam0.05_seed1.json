@@ -1,0 +1,16 @@
+{
+ "model": "bs",
+ "seed": 1,
+ "lam_pde": 0.05,
+ "lam_data": 100.0,
+ "labels": 30,
+ "boundary": 0,
+ "epochs": 3500,
+ "n": 10000,
+ "out": "runs2",
+ "train_seconds": 229.82941007614136,
+ "final_loss": 5.925977347942535e-06,
+ "final_data_mse": 1.541194549758984e-08,
+ "final_pde_mse": 8.769564738031477e-05,
+ "n_labelled": 30
+}

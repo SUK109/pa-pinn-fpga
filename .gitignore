@@ -1,0 +1,11 @@
+__pycache__/
+*.so
+hls_prj/
+hls_full/
+hls_aws/
+hls_synth/
+aws_tmp/
+*.pem
+.DS_Store
+.venv/
+.bootstrap/

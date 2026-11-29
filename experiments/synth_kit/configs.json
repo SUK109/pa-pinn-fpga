@@ -1,0 +1,84 @@
+{
+ "orig_uniform_16_6": {
+  "model": "runs/lam0.005_seed0.pt",
+  "prec": {
+   "weight": "ap_fixed<16,6>",
+   "bias": "ap_fixed<16,6>",
+   "accum": "ap_fixed<16,6>",
+   "act": "ap_fixed<16,6>",
+   "out": "ap_fixed<16,6>",
+   "inp": "ap_fixed<16,6>"
+  }
+ },
+ "orig_mixed16_lut8192": {
+  "model": "runs/lam0.005_seed0.pt",
+  "prec": {
+   "weight": "ap_fixed<16,4>",
+   "bias": "ap_fixed<16,4>",
+   "accum": "ap_fixed<24,8>",
+   "act": "ap_fixed<16,2>",
+   "out": "ap_fixed<20,1>",
+   "out_accum": "ap_fixed<28,6>",
+   "inp": "ap_fixed<16,2>",
+   "table": "ap_fixed<18,2>",
+   "table_size": 8192
+  }
+ },
+ "fix1_mixed16_default_lut": {
+  "model": "runs/payoff_log_lam0.005_seed0.pt",
+  "prec": {
+   "weight": "ap_fixed<16,4>",
+   "bias": "ap_fixed<16,4>",
+   "accum": "ap_fixed<24,8>",
+   "act": "ap_fixed<16,2>",
+   "preact": "ap_fixed<18,4>",
+   "out": "ap_fixed<24,6>",
+   "out_accum": "ap_fixed<32,8>",
+   "inp": "ap_fixed<16,2>",
+   "table": "ap_fixed<18,2>",
+   "table_size": 1024
+  }
+ },
+ "fix12_mixed16": {
+  "model": "runs/payoff_log_lam0.005_seed0.pt",
+  "prec": {
+   "weight": "ap_fixed<16,4>",
+   "bias": "ap_fixed<16,4>",
+   "accum": "ap_fixed<32,8>",
+   "act": "ap_fixed<24,2>",
+   "preact": "ap_fixed<26,4>",
+   "out": "ap_fixed<24,6>",
+   "out_accum": "ap_fixed<32,8>",
+   "inp": "ap_fixed<16,2>",
+   "table": "ap_fixed<24,2>",
+   "table_size": 128,
+   "tanh_mode": 2,
+   "tanh_ranges": [
+    1.8387833237648012,
+    3.638301539421082,
+    4.681707048416138
+   ]
+  }
+ },
+ "fix12_mixed12": {
+  "model": "runs/payoff_log_lam0.005_seed0.pt",
+  "prec": {
+   "weight": "ap_fixed<12,2>",
+   "bias": "ap_fixed<12,2>",
+   "accum": "ap_fixed<32,8>",
+   "act": "ap_fixed<24,2>",
+   "preact": "ap_fixed<26,4>",
+   "out": "ap_fixed<24,6>",
+   "out_accum": "ap_fixed<32,8>",
+   "inp": "ap_fixed<16,2>",
+   "table": "ap_fixed<24,2>",
+   "table_size": 128,
+   "tanh_mode": 2,
+   "tanh_ranges": [
+    1.8387833237648012,
+    3.638301539421082,
+    4.681707048416138
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "cpu": "Apple M1",
+ "os": "macOS-27.2-arm64-arm-64bit",
+ "torch": "2.15.0",
+ "pytorch_price_us": 52.625,
+ "pytorch_price_greeks_us": 585.3125,
+ "pinn_payoff_price_ns": 1092.19,
+ "spotcheck_mae_K100": 0.00705
+}
