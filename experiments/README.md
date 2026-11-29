@@ -68,5 +68,10 @@ Complete-pipeline designs use a 24-bit network input (`ap_fixed<24,2>`); Heston 
 `ap_fixed<12,3>`. `full_pipeline/pricer_top_v1_float_out.cpp` is the earlier, slower version
 (float output stage), kept for reference only.
 
-## License
-MIT License; see `LICENSE` in the repository root.
+## Final hardware results (place-and-route)
+| Step | Command / files | Output | Paper |
+|---|---|---|---|
+| Exact Black-Scholes FPGA baseline (same flow and interface) | `bs_closed_form/bs_top.cpp`, `bs_tb.cpp`, `build_bs_top.tcl` (`DO_CSIM=1 DO_SYN=1 DO_IMPL=1 vitis-run --mode hls --tcl build_bs_top.tcl`) | `results/place_and_route/bs_closed_form/` | Table (FPGA) |
+| Place-and-route of all 10 designs (Vivado 2025.2, out of context, 5 ns target) | `aws/run_impl.sh` | `results/place_and_route/<design>/*_export.rpt` | Table (FPGA) |
+| C/RTL co-simulation, 2,000 inputs: all outputs bit-identical | `aws/cosim.sh` | `hls_aws_results/cosim/` | Sec. V-B |
+| Accuracy against the $0.01 price step | inline analysis of the C-sim outputs | `results/tick_accuracy.json` | Sec. VII (price steps) |

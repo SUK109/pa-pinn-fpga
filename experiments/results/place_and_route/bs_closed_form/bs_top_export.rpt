@@ -1,0 +1,24 @@
+
+
+Implementation tool: Xilinx Vivado v.2025.2
+Project:             bs_top_prj
+Solution:            sol
+Device target:       xcu200-fsgd2104-2-e
+Report date:         Sun Nov 29 18:50:28 UTC 2026
+
+#=== Post-Implementation Resource usage ===
+SLICE:            0
+LUT:          40773
+FF:           36125
+DSP:            547
+BRAM:             0
+URAM:             0
+LATCH:            0
+SRL:           2781
+CLB:           8857
+
+#=== Final timing ===
+CP required:                     5.000
+CP achieved post-synthesis:      3.401
+CP achieved post-implementation: 4.667
+Timing met

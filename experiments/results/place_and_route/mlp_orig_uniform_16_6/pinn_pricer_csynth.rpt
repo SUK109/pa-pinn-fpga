@@ -1,0 +1,349 @@
+
+
+================================================================
+== Vitis HLS Report for 'pinn_pricer'
+================================================================
+* Date:           Sun Nov 29 17:09:16 2026
+
+* Version:        2025.2 (Build 6295257 on Nov 14 2025)
+* Project:        pinn_pricer_prj
+* Solution:       sol (Vivado IP Flow Target)
+* Product family: virtexuplus
+* Target device:  xcu200-fsgd2104-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  5.00 ns|  3.647 ns|     1.35 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+    |   min   |   max   |    min    |    max    | min | max |   Type  |
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |       16|       16|  80.000 ns|  80.000 ns|    1|    1|      yes|
+    +---------+---------+-----------+-----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+        |                                                                            |                                                                 |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+        |                                  Instance                                  |                              Module                             |   min   |   max   |    min    |    max    | min | max |   Type  |
+        +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+        |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config2_s_fu_59   |dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config2_s  |        1|        1|   5.000 ns|   5.000 ns|    1|    1|      yes|
+        |grp_tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config3_s_fu_65       |tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config3_s      |        2|        2|  10.000 ns|  10.000 ns|    1|    1|      yes|
+        |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config4_s_fu_103  |dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config4_s  |        1|        1|   5.000 ns|   5.000 ns|    1|    1|      yes|
+        |grp_tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config5_s_fu_139      |tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config5_s      |        2|        2|  10.000 ns|  10.000 ns|    1|    1|      yes|
+        |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config6_s_fu_177  |dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config6_s  |        1|        1|   5.000 ns|   5.000 ns|    1|    1|      yes|
+        |grp_tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config7_s_fu_213      |tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config7_s      |        2|        2|  10.000 ns|  10.000 ns|    1|    1|      yes|
+        |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config8_s_fu_235  |dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config8_s  |        1|        1|   5.000 ns|   5.000 ns|    1|    1|      yes|
+        +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+---------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++---------------------+---------+------+---------+---------+-----+
+|         Name        | BRAM_18K|  DSP |    FF   |   LUT   | URAM|
++---------------------+---------+------+---------+---------+-----+
+|DSP                  |        -|     -|        -|        -|    -|
+|Expression           |        -|     -|        0|       18|    -|
+|FIFO                 |        -|     -|        -|        -|    -|
+|Instance             |       40|  1187|     8808|    60142|    -|
+|Memory               |        -|     -|        -|        -|    -|
+|Multiplexer          |        -|     -|        0|       36|    -|
+|Register             |        -|     -|     2649|        -|    -|
++---------------------+---------+------+---------+---------+-----+
+|Total                |       40|  1187|    11457|    60196|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available SLR        |     1440|  2280|   788160|   394080|  320|
++---------------------+---------+------+---------+---------+-----+
+|Utilization SLR (%)  |        2|    52|        1|       15|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available            |     4320|  6840|  2364480|  1182240|  960|
++---------------------+---------+------+---------+---------+-----+
+|Utilization (%)      |       ~0|    17|       ~0|        5|    0|
++---------------------+---------+------+---------+---------+-----+
+
++ Detail: 
+    * Instance: 
+    +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+-----+------+-------+-----+
+    |                                  Instance                                  |                              Module                             | BRAM_18K| DSP |  FF  |  LUT  | URAM|
+    +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+-----+------+-------+-----+
+    |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config2_s_fu_59   |dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config2_s  |        0|  105|   176|   3332|    0|
+    |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config4_s_fu_103  |dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config4_s  |        0|  705|  5142|  31403|    0|
+    |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config6_s_fu_177  |dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config6_s  |        0|  368|  2600|  15454|    0|
+    |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config8_s_fu_235  |dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config8_s  |        0|    9|    81|    587|    0|
+    |grp_tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config3_s_fu_65       |tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config3_s      |       16|    0|   323|   3746|    0|
+    |grp_tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config5_s_fu_139      |tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config5_s      |       16|    0|   323|   3746|    0|
+    |grp_tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config7_s_fu_213      |tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config7_s      |        8|    0|   163|   1874|    0|
+    +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+-----+------+-------+-----+
+    |Total                                                                       |                                                                 |       40| 1187|  8808|  60142|    0|
+    +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+-----+------+-------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-------------------------------------------+----------+----+---+----+------------+------------+
+    |               Variable Name               | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-------------------------------------------+----------+----+---+----+------------+------------+
+    |ap_block_pp0_stage0_11001                  |       and|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001_ignoreCallOp122  |       and|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001_ignoreCallOp157  |       and|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001_ignoreCallOp175  |       and|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001_ignoreCallOp19   |       and|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001_ignoreCallOp194  |       and|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001_ignoreCallOp53   |       and|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001_ignoreCallOp88   |       and|   0|  0|   2|           1|           1|
+    |ap_enable_pp0                              |       xor|   0|  0|   2|           1|           2|
+    +-------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                      |          |   0|  0|  18|           9|          10|
+    +-------------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-----------------------+----+-----------+-----+-----------+
+    |          Name         | LUT| Input Size| Bits| Total Bits|
+    +-----------------------+----+-----------+-----+-----------+
+    |input_1_ap_vld_in_sig  |   9|          2|    1|          2|
+    |input_1_ap_vld_preg    |   9|          2|    1|          2|
+    |input_1_blk_n          |   9|          2|    1|          2|
+    |input_1_in_sig         |   9|          2|   64|        128|
+    +-----------------------+----+-----------+-----+-----------+
+    |Total                  |  36|          8|   67|        134|
+    +-----------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-----------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                           Name                                          | FF | LUT| Bits| Const Bits|
+    +-----------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                                                                |   1|   0|    1|          0|
+    |ap_block_pp0_stage0_subdone_grp0_done_reg                                                |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1                                                                  |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter10                                                                 |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter11                                                                 |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter12                                                                 |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter13                                                                 |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter14                                                                 |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter15                                                                 |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter16                                                                 |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2                                                                  |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter3                                                                  |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter4                                                                  |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter5                                                                  |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter6                                                                  |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter7                                                                  |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter8                                                                  |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter9                                                                  |   1|   0|    1|          0|
+    |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config4_s_fu_103_ap_start_reg  |   1|   0|    1|          0|
+    |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config6_s_fu_177_ap_start_reg  |   1|   0|    1|          0|
+    |grp_dense_latency_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_config8_s_fu_235_ap_start_reg  |   1|   0|    1|          0|
+    |grp_tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config3_s_fu_65_ap_start_reg       |   1|   0|    1|          0|
+    |grp_tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config5_s_fu_139_ap_start_reg      |   1|   0|    1|          0|
+    |grp_tanh_ap_fixed_16_6_5_3_0_ap_fixed_16_6_5_3_0_tanh_config7_s_fu_213_ap_start_reg      |   1|   0|    1|          0|
+    |input_1_ap_vld_preg                                                                      |   1|   0|    1|          0|
+    |input_1_preg                                                                             |  64|   0|   64|          0|
+    |layer2_out_10_reg_946                                                                    |  16|   0|   16|          0|
+    |layer2_out_11_reg_951                                                                    |  16|   0|   16|          0|
+    |layer2_out_12_reg_956                                                                    |  16|   0|   16|          0|
+    |layer2_out_13_reg_961                                                                    |  16|   0|   16|          0|
+    |layer2_out_14_reg_966                                                                    |  16|   0|   16|          0|
+    |layer2_out_15_reg_971                                                                    |  16|   0|   16|          0|
+    |layer2_out_16_reg_976                                                                    |  16|   0|   16|          0|
+    |layer2_out_17_reg_981                                                                    |  16|   0|   16|          0|
+    |layer2_out_18_reg_986                                                                    |  16|   0|   16|          0|
+    |layer2_out_19_reg_991                                                                    |  16|   0|   16|          0|
+    |layer2_out_1_reg_901                                                                     |  16|   0|   16|          0|
+    |layer2_out_20_reg_996                                                                    |  16|   0|   16|          0|
+    |layer2_out_21_reg_1001                                                                   |  16|   0|   16|          0|
+    |layer2_out_22_reg_1006                                                                   |  16|   0|   16|          0|
+    |layer2_out_23_reg_1011                                                                   |  16|   0|   16|          0|
+    |layer2_out_24_reg_1016                                                                   |  16|   0|   16|          0|
+    |layer2_out_25_reg_1021                                                                   |  16|   0|   16|          0|
+    |layer2_out_26_reg_1026                                                                   |  16|   0|   16|          0|
+    |layer2_out_27_reg_1031                                                                   |  16|   0|   16|          0|
+    |layer2_out_28_reg_1036                                                                   |  16|   0|   16|          0|
+    |layer2_out_29_reg_1041                                                                   |  16|   0|   16|          0|
+    |layer2_out_2_reg_906                                                                     |  16|   0|   16|          0|
+    |layer2_out_30_reg_1046                                                                   |  16|   0|   16|          0|
+    |layer2_out_31_reg_1051                                                                   |  16|   0|   16|          0|
+    |layer2_out_3_reg_911                                                                     |  16|   0|   16|          0|
+    |layer2_out_4_reg_916                                                                     |  16|   0|   16|          0|
+    |layer2_out_5_reg_921                                                                     |  16|   0|   16|          0|
+    |layer2_out_6_reg_926                                                                     |  16|   0|   16|          0|
+    |layer2_out_7_reg_931                                                                     |  16|   0|   16|          0|
+    |layer2_out_8_reg_936                                                                     |  16|   0|   16|          0|
+    |layer2_out_9_reg_941                                                                     |  16|   0|   16|          0|
+    |layer2_out_reg_896                                                                       |  16|   0|   16|          0|
+    |layer3_out_10_reg_1106                                                                   |  16|   0|   16|          0|
+    |layer3_out_11_reg_1111                                                                   |  16|   0|   16|          0|
+    |layer3_out_12_reg_1116                                                                   |  16|   0|   16|          0|
+    |layer3_out_13_reg_1121                                                                   |  16|   0|   16|          0|
+    |layer3_out_14_reg_1126                                                                   |  16|   0|   16|          0|
+    |layer3_out_15_reg_1131                                                                   |  16|   0|   16|          0|
+    |layer3_out_16_reg_1136                                                                   |  16|   0|   16|          0|
+    |layer3_out_17_reg_1141                                                                   |  16|   0|   16|          0|
+    |layer3_out_18_reg_1146                                                                   |  16|   0|   16|          0|
+    |layer3_out_19_reg_1151                                                                   |  16|   0|   16|          0|
+    |layer3_out_1_reg_1061                                                                    |  16|   0|   16|          0|
+    |layer3_out_20_reg_1156                                                                   |  16|   0|   16|          0|
+    |layer3_out_21_reg_1161                                                                   |  16|   0|   16|          0|
+    |layer3_out_22_reg_1166                                                                   |  16|   0|   16|          0|
+    |layer3_out_23_reg_1171                                                                   |  16|   0|   16|          0|
+    |layer3_out_24_reg_1176                                                                   |  16|   0|   16|          0|
+    |layer3_out_25_reg_1181                                                                   |  16|   0|   16|          0|
+    |layer3_out_26_reg_1186                                                                   |  16|   0|   16|          0|
+    |layer3_out_27_reg_1191                                                                   |  16|   0|   16|          0|
+    |layer3_out_28_reg_1196                                                                   |  16|   0|   16|          0|
+    |layer3_out_29_reg_1201                                                                   |  16|   0|   16|          0|
+    |layer3_out_2_reg_1066                                                                    |  16|   0|   16|          0|
+    |layer3_out_30_reg_1206                                                                   |  16|   0|   16|          0|
+    |layer3_out_31_reg_1211                                                                   |  16|   0|   16|          0|
+    |layer3_out_3_reg_1071                                                                    |  16|   0|   16|          0|
+    |layer3_out_4_reg_1076                                                                    |  16|   0|   16|          0|
+    |layer3_out_5_reg_1081                                                                    |  16|   0|   16|          0|
+    |layer3_out_6_reg_1086                                                                    |  16|   0|   16|          0|
+    |layer3_out_7_reg_1091                                                                    |  16|   0|   16|          0|
+    |layer3_out_8_reg_1096                                                                    |  16|   0|   16|          0|
+    |layer3_out_9_reg_1101                                                                    |  16|   0|   16|          0|
+    |layer3_out_reg_1056                                                                      |  16|   0|   16|          0|
+    |layer4_out_10_reg_1266                                                                   |  16|   0|   16|          0|
+    |layer4_out_11_reg_1271                                                                   |  16|   0|   16|          0|
+    |layer4_out_12_reg_1276                                                                   |  16|   0|   16|          0|
+    |layer4_out_13_reg_1281                                                                   |  16|   0|   16|          0|
+    |layer4_out_14_reg_1286                                                                   |  16|   0|   16|          0|
+    |layer4_out_15_reg_1291                                                                   |  16|   0|   16|          0|
+    |layer4_out_16_reg_1296                                                                   |  16|   0|   16|          0|
+    |layer4_out_17_reg_1301                                                                   |  16|   0|   16|          0|
+    |layer4_out_18_reg_1306                                                                   |  16|   0|   16|          0|
+    |layer4_out_19_reg_1311                                                                   |  16|   0|   16|          0|
+    |layer4_out_1_reg_1221                                                                    |  16|   0|   16|          0|
+    |layer4_out_20_reg_1316                                                                   |  16|   0|   16|          0|
+    |layer4_out_21_reg_1321                                                                   |  16|   0|   16|          0|
+    |layer4_out_22_reg_1326                                                                   |  16|   0|   16|          0|
+    |layer4_out_23_reg_1331                                                                   |  16|   0|   16|          0|
+    |layer4_out_24_reg_1336                                                                   |  16|   0|   16|          0|
+    |layer4_out_25_reg_1341                                                                   |  16|   0|   16|          0|
+    |layer4_out_26_reg_1346                                                                   |  16|   0|   16|          0|
+    |layer4_out_27_reg_1351                                                                   |  16|   0|   16|          0|
+    |layer4_out_28_reg_1356                                                                   |  16|   0|   16|          0|
+    |layer4_out_29_reg_1361                                                                   |  16|   0|   16|          0|
+    |layer4_out_2_reg_1226                                                                    |  16|   0|   16|          0|
+    |layer4_out_30_reg_1366                                                                   |  16|   0|   16|          0|
+    |layer4_out_31_reg_1371                                                                   |  16|   0|   16|          0|
+    |layer4_out_3_reg_1231                                                                    |  16|   0|   16|          0|
+    |layer4_out_4_reg_1236                                                                    |  16|   0|   16|          0|
+    |layer4_out_5_reg_1241                                                                    |  16|   0|   16|          0|
+    |layer4_out_6_reg_1246                                                                    |  16|   0|   16|          0|
+    |layer4_out_7_reg_1251                                                                    |  16|   0|   16|          0|
+    |layer4_out_8_reg_1256                                                                    |  16|   0|   16|          0|
+    |layer4_out_9_reg_1261                                                                    |  16|   0|   16|          0|
+    |layer4_out_reg_1216                                                                      |  16|   0|   16|          0|
+    |layer5_out_10_reg_1426                                                                   |  16|   0|   16|          0|
+    |layer5_out_11_reg_1431                                                                   |  16|   0|   16|          0|
+    |layer5_out_12_reg_1436                                                                   |  16|   0|   16|          0|
+    |layer5_out_13_reg_1441                                                                   |  16|   0|   16|          0|
+    |layer5_out_14_reg_1446                                                                   |  16|   0|   16|          0|
+    |layer5_out_15_reg_1451                                                                   |  16|   0|   16|          0|
+    |layer5_out_16_reg_1456                                                                   |  16|   0|   16|          0|
+    |layer5_out_17_reg_1461                                                                   |  16|   0|   16|          0|
+    |layer5_out_18_reg_1466                                                                   |  16|   0|   16|          0|
+    |layer5_out_19_reg_1471                                                                   |  16|   0|   16|          0|
+    |layer5_out_1_reg_1381                                                                    |  16|   0|   16|          0|
+    |layer5_out_20_reg_1476                                                                   |  16|   0|   16|          0|
+    |layer5_out_21_reg_1481                                                                   |  16|   0|   16|          0|
+    |layer5_out_22_reg_1486                                                                   |  16|   0|   16|          0|
+    |layer5_out_23_reg_1491                                                                   |  16|   0|   16|          0|
+    |layer5_out_24_reg_1496                                                                   |  16|   0|   16|          0|
+    |layer5_out_25_reg_1501                                                                   |  16|   0|   16|          0|
+    |layer5_out_26_reg_1506                                                                   |  16|   0|   16|          0|
+    |layer5_out_27_reg_1511                                                                   |  16|   0|   16|          0|
+    |layer5_out_28_reg_1516                                                                   |  16|   0|   16|          0|
+    |layer5_out_29_reg_1521                                                                   |  16|   0|   16|          0|
+    |layer5_out_2_reg_1386                                                                    |  16|   0|   16|          0|
+    |layer5_out_30_reg_1526                                                                   |  16|   0|   16|          0|
+    |layer5_out_31_reg_1531                                                                   |  16|   0|   16|          0|
+    |layer5_out_3_reg_1391                                                                    |  16|   0|   16|          0|
+    |layer5_out_4_reg_1396                                                                    |  16|   0|   16|          0|
+    |layer5_out_5_reg_1401                                                                    |  16|   0|   16|          0|
+    |layer5_out_6_reg_1406                                                                    |  16|   0|   16|          0|
+    |layer5_out_7_reg_1411                                                                    |  16|   0|   16|          0|
+    |layer5_out_8_reg_1416                                                                    |  16|   0|   16|          0|
+    |layer5_out_9_reg_1421                                                                    |  16|   0|   16|          0|
+    |layer5_out_reg_1376                                                                      |  16|   0|   16|          0|
+    |layer6_out_10_reg_1586                                                                   |  16|   0|   16|          0|
+    |layer6_out_11_reg_1591                                                                   |  16|   0|   16|          0|
+    |layer6_out_12_reg_1596                                                                   |  16|   0|   16|          0|
+    |layer6_out_13_reg_1601                                                                   |  16|   0|   16|          0|
+    |layer6_out_14_reg_1606                                                                   |  16|   0|   16|          0|
+    |layer6_out_15_reg_1611                                                                   |  16|   0|   16|          0|
+    |layer6_out_1_reg_1541                                                                    |  16|   0|   16|          0|
+    |layer6_out_2_reg_1546                                                                    |  16|   0|   16|          0|
+    |layer6_out_3_reg_1551                                                                    |  16|   0|   16|          0|
+    |layer6_out_4_reg_1556                                                                    |  16|   0|   16|          0|
+    |layer6_out_5_reg_1561                                                                    |  16|   0|   16|          0|
+    |layer6_out_6_reg_1566                                                                    |  16|   0|   16|          0|
+    |layer6_out_7_reg_1571                                                                    |  16|   0|   16|          0|
+    |layer6_out_8_reg_1576                                                                    |  16|   0|   16|          0|
+    |layer6_out_9_reg_1581                                                                    |  16|   0|   16|          0|
+    |layer6_out_reg_1536                                                                      |  16|   0|   16|          0|
+    |layer7_out_10_reg_1666                                                                   |  16|   0|   16|          0|
+    |layer7_out_11_reg_1671                                                                   |  16|   0|   16|          0|
+    |layer7_out_12_reg_1676                                                                   |  16|   0|   16|          0|
+    |layer7_out_13_reg_1681                                                                   |  16|   0|   16|          0|
+    |layer7_out_14_reg_1686                                                                   |  16|   0|   16|          0|
+    |layer7_out_15_reg_1691                                                                   |  16|   0|   16|          0|
+    |layer7_out_1_reg_1621                                                                    |  16|   0|   16|          0|
+    |layer7_out_2_reg_1626                                                                    |  16|   0|   16|          0|
+    |layer7_out_3_reg_1631                                                                    |  16|   0|   16|          0|
+    |layer7_out_4_reg_1636                                                                    |  16|   0|   16|          0|
+    |layer7_out_5_reg_1641                                                                    |  16|   0|   16|          0|
+    |layer7_out_6_reg_1646                                                                    |  16|   0|   16|          0|
+    |layer7_out_7_reg_1651                                                                    |  16|   0|   16|          0|
+    |layer7_out_8_reg_1656                                                                    |  16|   0|   16|          0|
+    |layer7_out_9_reg_1661                                                                    |  16|   0|   16|          0|
+    |layer7_out_reg_1616                                                                      |  16|   0|   16|          0|
+    +-----------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                                    |2649|   0| 2649|          0|
+    +-----------------------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------------+-----+-----+------------+--------------+--------------+
+|     RTL Ports     | Dir | Bits|  Protocol  | Source Object|    C Type    |
++-------------------+-----+-----+------------+--------------+--------------+
+|ap_clk             |   in|    1|  ap_ctrl_hs|   pinn_pricer|  return value|
+|ap_rst             |   in|    1|  ap_ctrl_hs|   pinn_pricer|  return value|
+|ap_start           |   in|    1|  ap_ctrl_hs|   pinn_pricer|  return value|
+|ap_done            |  out|    1|  ap_ctrl_hs|   pinn_pricer|  return value|
+|ap_idle            |  out|    1|  ap_ctrl_hs|   pinn_pricer|  return value|
+|ap_ready           |  out|    1|  ap_ctrl_hs|   pinn_pricer|  return value|
+|input_1_ap_vld     |   in|    1|      ap_vld|       input_1|       pointer|
+|input_1            |   in|   64|      ap_vld|       input_1|       pointer|
+|layer8_out         |  out|   16|      ap_vld|    layer8_out|       pointer|
+|layer8_out_ap_vld  |  out|    1|      ap_vld|    layer8_out|       pointer|
++-------------------+-----+-----+------------+--------------+--------------+
+
