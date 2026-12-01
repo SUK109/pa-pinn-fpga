@@ -75,3 +75,15 @@ Complete-pipeline designs use a 24-bit network input (`ap_fixed<24,2>`); Heston 
 | Place-and-route of all 10 designs (Vivado 2025.2, out of context, 5 ns target) | `aws/run_impl.sh` | `results/place_and_route/<design>/*_export.rpt` | Table (FPGA) |
 | C/RTL co-simulation, 2,000 inputs: all outputs bit-identical | `aws/cosim.sh` | `hls_aws_results/cosim/` | Sec. V-B |
 | Accuracy against the $0.01 price step | inline analysis of the C-sim outputs | `results/tick_accuracy.json` | Sec. VII (price steps) |
+
+## Review response (v5 paper)
+| Step | Command | Output | Paper |
+|---|---|---|---|
+| Stronger Heston CPU baselines: COS method (one option, and a 50-strike chain), batched quadrature, accuracy against a 32-panel reference | `cd bench_heston && clang++ -O3 -mcpu=native -std=c++17 bench_cos.cpp -o bench_cos && ./bench_cos` | `results/latency_heston_cos.json` | Sec. IV-B, VII |
+| SPY call-chain snapshot (Yahoo Finance, needs `yfinance`) | `cd market && python fetch_spy.py` | `market/spy_calls_<date>.csv` | Sec. VI (traded SPY) |
+| Build the 16-bit pricer as C++ (5 seeds; after `python gen_aws.py`) | `market/build_pricers.sh` | `market/bin/` | Sec. VI (traded SPY) |
+| Hardware pricer on traded SPY calls | `cd market && python real_spy_test.py` | `results/real_spy.json` | Sec. VI (traded SPY) |
+
+The raw Yahoo Finance snapshot is not redistributed. `market/real_in.txt` holds the 1,457 test inputs
+used in the paper (spot, strike, time to expiry in years, implied volatility); each trade price equals
+the Black-Scholes price of its row (r = 4.25%, no dividend).
